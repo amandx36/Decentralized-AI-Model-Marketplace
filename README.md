@@ -1,12 +1,12 @@
 #    Towards Completion 
 
-# 🧠 Decentralized AI Model Marketplace
+#  Decentralized AI Model Marketplace
 
 > Upload, own, and sell your AI/ML models on a blockchain-powered marketplace. Ownership is stored on Ethereum, files on IPFS, and payments happen through smart contracts — no middleman.
 
 ---
 
-## 🚀 What This Project Does
+##  What This Project Does
 
 - Developers upload their trained ML models (.pkl, .onnx, .pt, .h5)
 - Ownership is registered on Ethereum blockchain (can't be faked)
@@ -16,7 +16,7 @@
 
 ---
 
-## 🏗️ Tech Stack
+##  Tech Stack
 
 | Layer          | Technology                                         |
 | -------------- | -------------------------------------------------- |
@@ -30,7 +30,7 @@
 
 ---
 
-## 📁 Project Structure & Every File Explained
+##  Project Structure & Every File Explained
 
 ```
 decentralized-ai-marketplace/
@@ -47,7 +47,7 @@ decentralized-ai-marketplace/
 
 ---
 
-### 🔗 `blockchain/` — Smart Contracts
+###  `blockchain/` — Smart Contracts
 
 This folder contains the Solidity contracts that manage model ownership, access rights, and payments. It is a standard Hardhat project with unit tests and a simple deploy script.
 
@@ -93,7 +93,7 @@ blockchain/
 - Owner can assign roles (NONE, VIEWER, EDITOR, ADMIN) to addresses.
 - Backend can check a user’s role via `checkAccess()`.
 
-### 🧪 Running the blockchain tests and deploy script
+###  Running the blockchain tests and deploy script
 
 ```bash
 cd blockchain
@@ -111,7 +111,7 @@ npx hardhat run scripts/deploy.js
 
 ---
 
-### ☕ `backend/` — Java Spring Boot API
+###  `backend/` — Java Spring Boot API
 
 ```
 backend/
@@ -186,7 +186,7 @@ backend/
 
 ---
 
-### 🌐 `frontend/` — React App
+###  `frontend/` — React App
 
 ```
 frontend/
@@ -227,7 +227,7 @@ frontend/
 
 ---
 
-### 🐍 `ml-service/` — Python Inference Microservice
+###  `ml-service/` — Python Inference Microservice
 
 ```
 ml-service/
@@ -244,7 +244,7 @@ ml-service/
 
 ---
 
-## 🔐 Core Algorithms (Simple Version)
+##  Core Algorithms (Simple Version)
 
 ### Wallet Login Flow
 
@@ -295,7 +295,7 @@ ml-service/
 
 ---
 
-## ⚙️ Setup
+##  Setup
 
 ### Prerequisites
 
@@ -380,7 +380,7 @@ npm run dev
 
 ---
 
-## 📊 API Endpoints
+##  API Endpoints
 
 | Method | Endpoint               | Auth | What it does                             |
 | ------ | ---------------------- | ---- | ---------------------------------------- |
@@ -394,7 +394,7 @@ npm run dev
 
 ---
 
-## 📦 Key Dependencies
+##  Key Dependencies
 
 **`pom.xml` (Java)**
 
@@ -426,6 +426,6 @@ requests, numpy, pydantic — Utilities
 
 ---
 
-## 📄 License
+##  License
 
 MIT — do whatever you want with it.
