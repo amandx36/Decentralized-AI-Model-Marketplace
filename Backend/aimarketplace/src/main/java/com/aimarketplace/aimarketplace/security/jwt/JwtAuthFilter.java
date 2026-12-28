@@ -48,8 +48,8 @@ public class JwtAuthFilter extends OncePerRequestFilter {
                 String walletAddress = jwtService.extractWalletAddress(token);
                 Optional<User> optionalUser = userRepository.findByWalletAddress(walletAddress);
 
-                if (optionalUser.isPresent()) {
-                    UserPrincipal principal = new UserPrincipal(optionalUser.get());
+            if (optionalUser.isPresent() && optionalUser.get().isAccountNonLocked()) {  
+                UserPrincipal principal = new UserPrincipal(optionalUser.get());
                     UsernamePasswordAuthenticationToken authentication =
                             new UsernamePasswordAuthenticationToken(
                                     principal,

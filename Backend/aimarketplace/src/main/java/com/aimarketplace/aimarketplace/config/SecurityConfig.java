@@ -50,6 +50,7 @@ public class SecurityConfig {
                         .requestMatchers(new AntPathRequestMatcher("/health")).permitAll()
                         .requestMatchers(new AntPathRequestMatcher("/api/v1/model-uploads", "POST")).authenticated()
                         .requestMatchers(new AntPathRequestMatcher("/api/v1/model-uploads/**")).authenticated()
+                        .requestMatchers(new AntPathRequestMatcher("/admin/**")).hasAuthority("ROLE_ADMIN") // for the admin 
                         .anyRequest().authenticated()
                 )
 

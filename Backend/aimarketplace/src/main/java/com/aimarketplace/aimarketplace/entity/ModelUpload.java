@@ -33,4 +33,7 @@ public class ModelUpload {
     private String status;
     private Instant createdAt;
     private Instant expiresAt;
+    private String reviewedBy;  // admin  wallet which approve the model   
+    private String rejectReason;
+    private Instant reviewedAt;
 }
